@@ -1,0 +1,51 @@
+# Virtual Environment
+
+venv/
+.env/
+.venv/
+
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# MacOS
+
+.DS_Store
+
+# Jupyter notebooks
+
+.ipynb_checkpoints/
+
+# Environment variables
+
+.env
+
+# Logs
+
+*.log
+
+# Build / packaging
+
+build/
+dist/
+*.egg-info/
+
+# IDE files
+
+.vscode/
+.idea/
+
+# Temporary files
+
+*.tmp
+*.swp
+
+# Testing / coverage
+
+.coverage
+htmlcov/
+
+
